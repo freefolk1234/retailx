@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "711212204208",
+    "project_id": "firesew-52767",
+    "storage_bucket": "firesew-52767.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:711212204208:android:583c1012088c90e8b53b75",
+        "android_client_info": {
+          "package_name": "com.example.firesew"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWMsnnF8HX8W-8tvzzLacw4FGWq3Gu0XU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
